@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dhivya's personal portfolio website">
+  <title>Dhivya | Personal Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="logo" href="#home">Dhivya<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">HELLO, WELCOME TO MY PORTFOLIO</p>
+        <h1>Hi, I'm <span>Dhivya</span></h1>
+        <h2>Student &amp; Aspiring Developer</h2>
+        <p class="hero-text">I enjoy learning programming and creating simple, useful web applications. Explore my skills and projects below.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">View My Projects</a>
+          <a class="button secondary" href="#contact">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Decorative initials">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="initials">D<span>.</span></div>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">GET TO KNOW ME</p>
+        <h2>About Me</h2>
+      </div>
+      <div class="about-card">
+        <p>I'm Dhivya, a student interested in software development and technology. I am learning programming languages and web development, and I like improving my skills by working on projects. My goal is to keep learning and build creative, user-friendly applications.</p>
+      </div>
+    </section>
+
+    <section class="section soft-section" id="skills">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">WHAT I WORK WITH</p>
+          <h2>My Skills</h2>
+          <p class="section-subtitle">Programming languages and web technologies I have learned or am currently learning.</p>
+        </div>
+        <div class="skills-grid">
+          <div class="skill">HTML</div>
+          <div class="skill">CSS</div>
+          <div class="skill">JavaScript <small>Basic</small></div>
+          <div class="skill">Java</div>
+          <div class="skill">C</div>
+          <div class="skill">C++</div>
+          <div class="skill">Python</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading">
+        <p class="eyebrow">MY WORK</p>
+        <h2>Projects</h2>
+        <p class="section-subtitle">Projects I have completed and tasks I am working on.</p>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card">
+          <span class="project-number">01</span>
+          <h3>Movie Watchlist</h3>
+          <p>A project for keeping track of movies to watch.</p>
+          <span class="tag">Completed project</span>
+        </article>
+        <article class="project-card">
+          <span class="project-number">02</span>
+          <h3>Personal Portfolio Website</h3>
+          <p>A responsive website introducing me, my skills, projects and contact details.</p>
+          <span class="tag">Internship Task 1</span>
+        </article>
+        <article class="project-card">
+          <span class="project-number">03</span>
+          <h3>To-Do List Web App</h3>
+          <p>A task management app to add, edit and delete tasks, with browser storage.</p>
+          <span class="tag">Internship Task 2</span>
+        </article>
+        <article class="project-card">
+          <span class="project-number">04</span>
+          <h3>Simple REST API with Node.js</h3>
+          <p>A basic REST API to add, view, update and delete records using Node.js and Express.</p>
+          <span class="tag">Internship Task 3</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-inner">
+        <div>
+          <p class="eyebrow">LET'S CONNECT</p>
+          <h2>Contact Me</h2>
+          <p>If you would like to get in touch, feel free to send me an email.</p>
+        </div>
+        <a class="email-link" href="mailto:dhivya200712k@gmail.com">dhivya200712k@gmail.com</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Dhivya. Personal Portfolio.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
